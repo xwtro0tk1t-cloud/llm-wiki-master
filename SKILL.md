@@ -10,6 +10,7 @@ description: |
   触发条件：用户明确提到"知识库"、"wiki"、"llm-wiki-master"、"llm-wiki"，或要求对已初始化的知识库执行
   消化、查询、健康检查等操作。不要在用户只是要求"总结这篇文章"时触发——必须是明确的
   知识库相关意图。
+  也用于按 AI 项目汇总工作，从会话和关联 Git worktree 归档文档、用户要求和决策，并更新本地 Wiki 与 Dashboard。
   增强版额外覆盖：项目型多源 traceability、Graphify 辅助查询、Lark/Feishu reader 协同、
   LLM Wiki App / Obsidian / Graphify 导出质量门禁、source_ref 空壳页和
   "(Analysis not available)" 占位页清理。
@@ -37,6 +38,12 @@ llm-wiki 帮你构建一个**持续增长的个人知识库**。它不是传统�
 ## 核心理念
 
 传统方式（RAG/聊天记录）的问题：每次问问题，AI 都要从头阅读原始文件，没有积累。知识库的价值在于**知识被编译一次，然后持续维护**，而不是每次重新推导。
+
+## 工作复盘场景
+
+用户要求初始化工作知识库、按 AI 项目总结本周或本月工作、固化会话证据或刷新 Dashboard 时，读 [工作复盘与 Dashboard](references/work-review.md)。首次由用户选择根目录、资料范围和看板模板；有既有看板直接适配。不同角色复用采集、留证和更新逻辑。
+
+要把 AI 会话生成的文件、worktree 中的交付物、用户指示与决策保全为可回读记录时，再读 [会话与工作树归档](references/work-capture.md)。使用已绑定项目和来源范围；历史任务授权只作为原任务证据。
 
 ## 快速开始
 

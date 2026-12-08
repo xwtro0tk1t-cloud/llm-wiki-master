@@ -1,0 +1,13 @@
+{
+  "project": "Example project",
+  "title": "Work Dashboard",
+  "timezone": "UTC",
+  "audiences": ["Personal overview"],
+  "sources": {
+    "projects": [],
+    "local_directories": [".."]
+  },
+  "dashboard": {
+    "mode": "default"
+  }
+}

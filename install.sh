@@ -18,7 +18,7 @@ WITH_OPTIONAL_ADAPTERS=0
 # 这些项目都在运行时会被读取或链接：
 # - 入口与说明文件：README / CLAUDE / AGENTS / CHANGELOG
 # - 安装入口：install.sh / setup.sh
-# - 实际执行内容：SKILL.md / scripts / templates / deps
+# - 实际执行内容：SKILL.md / scripts / templates / references / deps
 # - 平台薄入口：platforms（README、CLAUDE、AGENTS 都会引用）
 MANAGED_ITEMS=(
   "SKILL.md"
@@ -32,6 +32,7 @@ MANAGED_ITEMS=(
   "install.ps1"
   "scripts"
   "templates"
+  "references"
   "deps"
   "platforms"
 )

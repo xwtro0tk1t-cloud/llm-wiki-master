@@ -20,6 +20,17 @@ Common uses:
 | Personal knowledge base | Reading notes, goals, learning paths |
 | Multi-source analysis | Local files + web + PDFs + videos + Lark + code graphs |
 
+## Work Review
+
+Turn selected AI conversations and local evidence into a work ledger, weekly reports, and a dashboard. The work review workflow supports any role and uses Python 3.9 or newer.
+
+- **First dashboard.** Choose a wiki root, audience, and preferred layout. Use the default HTML dashboard or supply a template and builder.
+- **Existing dashboard.** Write the latest work summary to the dashboard’s configured JSON input. Run its local builder when requested and keep historical reviews in a separate feed.
+- **Conversation and worktree archive.** Preserve reviewed deliverables by SHA-256 and link documents, user decisions, and work items to their source messages.
+- **Weekly reports.** Keep each ISO week’s report and evidence index in the wiki. The same workflow can run on a user-configured schedule.
+
+Start with the [work review guide](references/work-review.md), the [profile template](templates/work-review-profile.template.json), and the [archive guide](references/work-capture.md). Keep populated profiles, conversation excerpts, and evidence in the local workspace.
+
 ## Install
 
 Install with an explicit `llm-wiki-master` target directory:
